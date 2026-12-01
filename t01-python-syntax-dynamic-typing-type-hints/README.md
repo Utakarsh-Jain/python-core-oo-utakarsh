@@ -1,8 +1,8 @@
-﻿# Topic 1 - Python Syntax, Dynamic Typing and Type Hints
+# Topic 1 - Python Syntax, Dynamic Typing and Type Hints
 
 ## Overview
 
-This topic focuses on Python fundamentals, dynamic typing, type hints, type-safe calculations, and runtime validation using Python's typing module.
+This topic focuses on Python fundamentals, dynamic typing, type hints, type-safe calculations, and runtime validation using Python's `typing` module.
 
 The problems are implemented using Python 3.11 and managed with `uv`.
 
@@ -20,55 +20,55 @@ The problems are implemented using Python 3.11 and managed with `uv`.
 
 ```text
 t01-python-syntax-dynamic-typing-type-hints/
-Γöé
-Γö£ΓöÇΓöÇ README.md
-Γö£ΓöÇΓöÇ .venv/
-Γö£ΓöÇΓöÇ uv.lock
-Γöé
-Γö£ΓöÇΓöÇ t01-p01-electricity-bill-by-tariff-slabs/
-Γöé   Γö£ΓöÇΓöÇ README.md
-Γöé   Γö£ΓöÇΓöÇ pyproject.toml
-Γöé   Γö£ΓöÇΓöÇ requirements-dev.txt
-Γöé   ΓööΓöÇΓöÇ src/
-Γöé       ΓööΓöÇΓöÇ electricity_bill/
-Γöé           Γö£ΓöÇΓöÇ __init__.py
-Γöé           ΓööΓöÇΓöÇ billing.py
-Γöé
-Γö£ΓöÇΓöÇ t01-p02-employee-payslip-generator/
-Γöé   Γö£ΓöÇΓöÇ README.md
-Γöé   Γö£ΓöÇΓöÇ pyproject.toml
-Γöé   Γö£ΓöÇΓöÇ requirements-dev.txt
-Γöé   ΓööΓöÇΓöÇ src/
-Γöé       ΓööΓöÇΓöÇ employee_payslip/
-Γöé           Γö£ΓöÇΓöÇ __init__.py
-Γöé           ΓööΓöÇΓöÇ payslip.py
-Γöé
-Γö£ΓöÇΓöÇ t01-p03-normalizing-vendor-price-feeds/
-Γöé   Γö£ΓöÇΓöÇ README.md
-Γöé   Γö£ΓöÇΓöÇ pyproject.toml
-Γöé   Γö£ΓöÇΓöÇ requirements-dev.txt
-Γöé   ΓööΓöÇΓöÇ src/
-Γöé       ΓööΓöÇΓöÇ vendor_price/
-Γöé           Γö£ΓöÇΓöÇ __init__.py
-Γöé           ΓööΓöÇΓöÇ normalize.py
-Γöé
-Γö£ΓöÇΓöÇ t01-p04-type-safe-courier-rate-calculator/
-Γöé   Γö£ΓöÇΓöÇ README.md
-Γöé   Γö£ΓöÇΓöÇ pyproject.toml
-Γöé   Γö£ΓöÇΓöÇ requirements-dev.txt
-Γöé   ΓööΓöÇΓöÇ src/
-Γöé       ΓööΓöÇΓöÇ courier_rate/
-Γöé           Γö£ΓöÇΓöÇ __init__.py
-Γöé           ΓööΓöÇΓöÇ calculator.py
-Γöé
-ΓööΓöÇΓöÇ t01-p05-webhook-payload-validator-using-type-hints/
-    Γö£ΓöÇΓöÇ README.md
-    Γö£ΓöÇΓöÇ pyproject.toml
-    Γö£ΓöÇΓöÇ requirements-dev.txt
-    ΓööΓöÇΓöÇ src/
-        ΓööΓöÇΓöÇ payment_validator/
-            Γö£ΓöÇΓöÇ __init__.py
-            ΓööΓöÇΓöÇ validator.py
+│
+├── README.md
+├── .venv/
+├── uv.lock
+│
+├── t01-p01-electricity-bill-by-tariff-slabs/
+│   ├── README.md
+│   ├── pyproject.toml
+│   ├── requirements-dev.txt
+│   └── src/
+│       └── electricity_bill/
+│           ├── __init__.py
+│           └── billing.py
+│
+├── t01-p02-employee-payslip-generator/
+│   ├── README.md
+│   ├── pyproject.toml
+│   ├── requirements-dev.txt
+│   └── src/
+│       └── employee_payslip/
+│           ├── __init__.py
+│           └── payslip.py
+│
+├── t01-p03-normalizing-vendor-price-feeds/
+│   ├── README.md
+│   ├── pyproject.toml
+│   ├── requirements-dev.txt
+│   └── src/
+│       └── vendor_price/
+│           ├── __init__.py
+│           └── normalize.py
+│
+├── t01-p04-type-safe-courier-rate-calculator/
+│   ├── README.md
+│   ├── pyproject.toml
+│   ├── requirements-dev.txt
+│   └── src/
+│       └── courier_rate/
+│           ├── __init__.py
+│           └── calculator.py
+│
+└── t01-p05-webhook-payload-validator-using-type-hints/
+    ├── README.md
+    ├── pyproject.toml
+    ├── requirements-dev.txt
+    └── src/
+        └── payment_validator/
+            ├── __init__.py
+            └── validator.py
 ```
 
 ## Problems
@@ -134,17 +134,21 @@ t01-python-syntax-dynamic-typing-type-hints/
 
 ## Environment Setup
 
-Python version: 3.11+
+**Python Version:** 3.11+
 
 This topic uses one shared virtual environment for all five problems.
 
-Run the following commands from the Topic 1 directory:
+Run the following commands from the Topic 1 directory.
+
+### 1. Synchronize Dependencies
 
 ```powershell
 uv sync
 ```
 
-Install development dependencies if required:
+### 2. Install Development Dependencies
+
+Install the development dependencies if required:
 
 ```powershell
 uv pip install -r t01-p01-electricity-bill-by-tariff-slabs/requirements-dev.txt
@@ -152,33 +156,33 @@ uv pip install -r t01-p01-electricity-bill-by-tariff-slabs/requirements-dev.txt
 
 ## Running the Programs
 
-Run each problem from the Topic 1 directory.
+Run each problem from the Topic 1 root directory.
 
-### P01
+### P01 - Electricity Bill
 
 ```powershell
 uv run --active python t01-p01-electricity-bill-by-tariff-slabs/src/electricity_bill/billing.py
 ```
 
-### P02
+### P02 - Employee Payslip
 
 ```powershell
 uv run --active python t01-p02-employee-payslip-generator/src/employee_payslip/payslip.py
 ```
 
-### P03
+### P03 - Vendor Price Normalization
 
 ```powershell
 uv run --active python t01-p03-normalizing-vendor-price-feeds/src/vendor_price/normalize.py
 ```
 
-### P04
+### P04 - Courier Rate Calculator
 
 ```powershell
 uv run --active python t01-p04-type-safe-courier-rate-calculator/src/courier_rate/calculator.py
 ```
 
-### P05
+### P05 - Webhook Payload Validator
 
 ```powershell
 uv run --active python t01-p05-webhook-payload-validator-using-type-hints/src/payment_validator/validator.py
@@ -186,13 +190,17 @@ uv run --active python t01-p05-webhook-payload-validator-using-type-hints/src/pa
 
 ## Code Quality Checks
 
-Run Ruff to check code quality:
+### 1. Ruff - Linting
+
+Check code quality and identify potential issues:
 
 ```powershell
 uv run --active ruff check .
 ```
 
-Check formatting:
+### 2. Ruff - Formatting
+
+Check whether the code follows formatting standards:
 
 ```powershell
 uv run --active ruff format --check .
@@ -204,13 +212,17 @@ Apply formatting when required:
 uv run --active ruff format .
 ```
 
-Check type annotations:
+### 3. Type Annotation Checks
+
+Check type annotation-related linting rules:
 
 ```powershell
 uv run --active ruff check . --select ANN
 ```
 
-Run Mypy strict type checking on individual problems:
+### 4. Mypy - Strict Type Checking
+
+Run strict type checking on individual problems:
 
 ```powershell
 uv run --active mypy --strict t01-p04-type-safe-courier-rate-calculator/src/courier_rate/calculator.py
@@ -250,4 +262,6 @@ uv run --active mypy --strict t01-p05-webhook-payload-validator-using-type-hints
 
 ## Conclusion
 
-Topic 1 covers the fundamentals of Python syntax, dynamic typing, type hints, and runtime validation. The five problems provide practical experience in writing structured, readable, and type-safe Python programs.
+Topic 1 covers the fundamentals of Python syntax, dynamic typing, type hints, and runtime validation.
+
+The five problems provide practical experience in writing structured, readable, maintainable, and type-safe Python programs.
