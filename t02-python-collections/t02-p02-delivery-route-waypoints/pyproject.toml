@@ -1,0 +1,12 @@
+
+[project]
+name = "delivery-route-waypoints"
+version = "0.1.0"
+description = "Process delivery route waypoints using tuples"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 88
+
+[tool.mypy]
+strict = true

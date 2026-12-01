@@ -1,0 +1,11 @@
+[project]
+name = "card-fraud-velocity-detector"
+version = "0.1.0"
+description = "Detect card fraud using sliding windows and deques"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 88
+
+[tool.mypy]
+strict = true
