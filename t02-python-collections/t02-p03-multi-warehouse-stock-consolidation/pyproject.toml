@@ -1,0 +1,12 @@
+
+[project]
+name = "multi-warehouse-stock-consolidation"
+version = "0.1.0"
+description = "Consolidate inventory from multiple warehouses"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 88
+
+[tool.mypy]
+strict = true
