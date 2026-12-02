@@ -2,7 +2,7 @@
 Problem: T05-P01 - Signup Form Validators Module
 Author: Utakarsh Jain
 
-Validate signup details using reusable imported functions.
+Validate signup details using reusable imported functions...
 """
 
 from signup_validator.validators import is_strong_password, is_valid_email
