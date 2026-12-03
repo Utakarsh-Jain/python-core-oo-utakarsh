@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: legacy-sdk
+Version: 1.1
+Summary: Legacy SDK with an updated urllib3 requirement
+Requires-Python: >=3.11
+Requires-Dist: urllib3>=2
