@@ -4,3 +4,17 @@ __pycache__/
 .env
 .mypy_cache/
 .ruff_cache/
+
+# Python virtual environments
+**/.venv/
+**/.venv*/
+**/venv/
+**/env/
+
+# Python cache
+**/__pycache__/
+*.py[cod]
+
+# Temporary files
+**/original.txt
+**/rebuilt.txt
