@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: flooring-cost-estimator
+Version: 0.1.0
+Summary: Flooring cost estimation using polymorphism
+Requires-Python: >=3.11

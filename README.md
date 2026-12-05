@@ -1136,9 +1136,7 @@ By completing this topic, the exercises demonstrate how object-oriented Python c
 - Parking resource and ticket management
 - Safe currency arithmetic using immutable value objects
 
-## Author
-
-**Utakarsh Jain**
+---
 
 # Topic 8 - Inheritance in Python
 
@@ -1227,3 +1225,79 @@ uv run --active mypy --strict .\t08-p05-insurance-premium-template-method\src
 ## Learning Outcome
 
 By completing these exercises, the learner gains practical experience in designing reusable class hierarchies, extending existing behavior, understanding multiple inheritance, choosing between inheritance and composition, and implementing structured workflows using abstract classes.
+
+---
+
+# Topic 9 · Polymorphism
+
+## Overview
+
+This topic covers polymorphism in Python through method overriding, duck typing, abstract base classes, strategy patterns, and dynamic registries.
+
+The exercises demonstrate how different objects can share a common interface while providing their own implementations.
+
+## Problems Completed
+
+| No. | Problem | Difficulty | Concepts |
+|---|---|---|---|
+| 9.1 | Flooring Cost Estimator for Mixed Room Shapes | Intermediate | Method overriding, polymorphism |
+| 9.2 | Checkout with Card, UPI and Wallet | Intermediate | Duck typing, polymorphism |
+| 9.3 | Report Exporters Using ABC and a Factory | Intermediate | ABC, Factory Pattern |
+| 9.4 | Airline Dynamic Pricing Strategies | Hard | Strategy Pattern, rule composition |
+| 9.5 | Multi-Country Tax Calculators | Hard | Strategy Pattern, decorators, registry |
+
+## Project Structure
+
+```text
+t09-polymorphism/
+├── t09-p01-flooring-cost-estimator/
+├── t09-p02-checkout-payment-methods/
+├── t09-p03-report-exporters-factory/
+├── t09-p04-airline-dynamic-pricing/
+├── t09-p05-multi-country-tax-calculators/
+└── README.md
+```
+
+## Key Concepts
+
+### 1. Method Overriding
+Different shape classes implement their own `area()` method while sharing a common interface.
+
+### 2. Duck Typing
+Different payment methods provide a common `pay()` operation without requiring a shared inheritance hierarchy.
+
+### 3. Abstract Base Classes
+Abstract classes define required methods for concrete implementations, as demonstrated by report exporters and tax policies.
+
+### 4. Factory Pattern
+The report exporter factory creates the appropriate exporter based on the requested file format.
+
+### 5. Strategy Pattern
+Independent pricing and tax strategies encapsulate business rules and can be composed or extended without changing the main calculation logic.
+
+### 6. Decorators and Registries
+Tax policies register themselves using `@register(region)`, allowing new regions to be added dynamically.
+
+## Technologies and Tools
+
+- Python 3.11+
+- Object-Oriented Programming
+- Abstract Base Classes
+- Type Hints
+- Decimal arithmetic
+- Black
+- Ruff
+- Mypy
+
+## Quality Checks
+
+The exercises use the following tools for code quality and static type checking:
+
+```powershell
+uv run --active python -m black --check .
+uv run --active ruff check .
+uv run --active ruff format --check .
+uv run --active mypy --strict .\src
+```
+
+**Author:** Utakarsh Jain
