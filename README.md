@@ -1140,3 +1140,90 @@ By completing this topic, the exercises demonstrate how object-oriented Python c
 
 **Utakarsh Jain**
 
+# Topic 8 - Inheritance in Python
+
+## Overview
+
+This topic covers inheritance and object-oriented design concepts in Python through five practical exercises. It focuses on code reuse, method overriding, cooperative multiple inheritance, composition, and the Template Method design pattern.
+
+## Exercises
+
+| Exercise | Problem | Concepts Covered |
+|---|---|---|
+| 8.1 | Vehicle Rental Pricing | Basic inheritance, `super()`, method overriding |
+| 8.2 | Payroll for Engineers and Managers | Inheritance, extending parent functionality, method overriding |
+| 8.3 | Hospital Billing Mixins | Multiple inheritance, cooperative mixins, MRO, `super()` |
+| 8.4 | Alerts via Composition | Inheritance vs composition, reusable components |
+| 8.5 | Insurance Premium Engine | Abstract classes, Template Method design pattern |
+
+## Project Structure
+
+```text
+t08-inheritance/
+├── t08-p01-vehicle-rental-pricing/
+├── t08-p02-payroll-for-engineers-and-managers/
+├── t08-p03-hospital-billing-mixins/
+├── t08-p04-alerts-composition/
+├── t08-p05-insurance-premium-template-method/
+└── README.md
+```
+
+Each exercise contains:
+- `src/` – Python package and implementation modules
+- `main.py` – User-input-based program execution
+- `pyproject.toml` – Project and tool configuration
+- `requirements.txt` – Development dependencies
+- `README.md` – Exercise-specific documentation
+
+## Key Concepts
+
+### Inheritance
+Allows a child class to reuse and extend the functionality of a parent class.
+
+### Method Overriding
+Allows subclasses to provide their own implementation of inherited methods.
+
+### `super()`
+Provides access to methods from the next class in the method resolution order.
+
+### Multiple Inheritance and MRO
+Allows a class to inherit from multiple parent classes. Python's Method Resolution Order determines the sequence in which methods are resolved.
+
+### Mixins
+Small reusable classes that add specific functionality to other classes.
+
+### Composition
+Builds complex objects by combining independent components instead of relying entirely on inheritance.
+
+### Abstract Base Classes
+Define a common interface and require subclasses to implement specified methods.
+
+### Template Method Design Pattern
+Defines a reusable algorithm workflow in a base class while allowing subclasses to customize individual steps.
+
+## Development Tools
+
+- Python 3.11+
+- uv
+- Black
+- Ruff
+- Mypy
+
+## Quality Checks
+
+Run from the Topic 8 directory:
+
+```powershell
+uv run --active python -m black --check .
+uv run --active ruff check .
+uv run --active ruff format --check .
+uv run --active mypy --strict .\t08-p01-vehicle-rental-pricing\src
+uv run --active mypy --strict .\t08-p02-payroll-for-engineers-and-managers\src
+uv run --active mypy --strict .\t08-p03-hospital-billing-mixins\src
+uv run --active mypy --strict .\t08-p04-alerts-composition\src
+uv run --active mypy --strict .\t08-p05-insurance-premium-template-method\src
+```
+
+## Learning Outcome
+
+By completing these exercises, the learner gains practical experience in designing reusable class hierarchies, extending existing behavior, understanding multiple inheritance, choosing between inheritance and composition, and implementing structured workflows using abstract classes.
