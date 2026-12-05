@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: retail-product-catalog
+Version: 0.1.0
+Summary: Immutable retail product records using dataclasses
+Requires-Python: >=3.11

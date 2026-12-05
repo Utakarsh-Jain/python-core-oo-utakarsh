@@ -1299,5 +1299,83 @@ uv run --active ruff check .
 uv run --active ruff format --check .
 uv run --active mypy --strict .\src
 ```
+---
+
+# Topic 10 – Dataclasses
+
+## Overview
+This topic covers Python dataclasses and their use in building structured, maintainable data models. It explores default values, validation, immutability, serialization, and event-driven data structures.
+
+## Learning Objectives
+- Create data classes using `@dataclass`.
+- Use `field(default_factory=...)` for safe mutable defaults.
+- Validate data using `__post_init__()`.
+- Define computed properties.
+- Serialize dataclass objects using `asdict()`.
+- Create modified copies using `dataclasses.replace()`.
+- Build immutable, slotted, keyword-only dataclasses.
+- Serialize and reconstruct typed events using a registry.
+
+## Exercises
+
+| Exercise | Description | Concepts |
+|---|---|---|
+| 10.1 | Retail Product Catalog Records | `frozen=True`, sorting, immutability |
+| 10.2 | Patient Record with Safe Defaults | `field(default_factory=list)` |
+| 10.3 | Order with Validated Line Items | `__post_init__()`, validation, properties |
+| 10.4 | Application Configuration Loader | `fields()`, `asdict()`, `replace()`, JSON, logging |
+| 10.5 | Event-Sourced Account with Typed Events | `frozen`, `slots`, `kw_only`, type registry, event replay |
+
+## Project Structure
+
+```text
+t10-dataclasses/
+├── t10-p01-retail-product-catalog/
+├── t10-p02-patient-record-safe-defaults/
+├── t10-p03-validated-order-line-items/
+├── t10-p04-application-config-loader/
+├── t10-p05-event-sourced-account/
+└── README.md
+```
+
+Each exercise contains:
+- `src/` – Python package and implementation
+- `main.py` – executable demonstration
+- `pyproject.toml` – project configuration
+- `requirements.txt` – development tools
+- `README.md` – exercise documentation
+
+## Running an Exercise
+
+Navigate to the required exercise folder and run:
+
+```powershell
+$env:PYTHONPATH = "src"
+python main.py
+```
+
+## Code Quality Checks
+
+Run these commands from an exercise folder:
+
+```powershell
+uv run --active python -m black --check .
+uv run --active ruff check .
+uv run --active ruff format --check .
+uv run --active mypy --strict .\src
+```
+
+## Technologies and Tools
+- Python 3.11+
+- Dataclasses
+- JSON
+- Python Logging
+- Black
+- Ruff
+- Mypy
+- uv
+
+## Key Takeaways
+This topic demonstrates how dataclasses simplify data modeling while supporting safe defaults, validation, immutability, serialization, and event-based processing.
 
 **Author:** Utakarsh Jain
