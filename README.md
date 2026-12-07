@@ -1379,3 +1379,57 @@ uv run --active mypy --strict .\src
 This topic demonstrates how dataclasses simplify data modeling while supporting safe defaults, validation, immutability, serialization, and event-based processing.
 
 **Author:** Utakarsh Jain
+
+
+---
+# T11 – Exception Handling
+
+## Overview
+This topic covers Python exception handling techniques used to build reliable applications. It focuses on handling runtime failures, creating custom exceptions, ensuring cleanup, maintaining consistent API error responses, aggregating multiple errors, and rolling back completed operations.
+
+## Problems
+
+| Problem | Title | Concepts |
+|---|---|---|
+| T11-P01 | ATM Withdrawal Flow | try-except, ValueError, input validation |
+| T11-P02 | Safe CSV Upload Processing | Custom exceptions, context managers, try-finally, cleanup |
+| T11-P03 | Consistent API Error Responses | Exception hierarchy, exception chaining, logging, error contracts |
+| T11-P04 | Bulk Customer Import with ExceptionGroup | ExceptionGroup, except*, batch validation |
+| T11-P05 | Order Fulfillment with Rollback | Saga Pattern, compensating transactions, reverse-order rollback |
+
+## Project Structure
+```text
+t11-exception-handling/
+├── t11-p01-atm-withdrawal-flow/
+├── t11-p02-safe-csv-upload/
+├── t11-p03-consistent-api-error-responses/
+├── t11-p04-bulk-customer-import/
+├── t11-p05-order-fulfillment-saga/
+└── README.md
+```
+
+## Tools and Requirements
+- Python 3.11 or newer
+- uv
+- Black
+- Ruff
+- Mypy
+
+## Code Quality Checks
+Run the following commands from an individual problem folder:
+
+```powershell
+uv run --active python -m black --check .
+uv run --active ruff check .
+uv run --active ruff format --check .
+uv run --active mypy --strict .\src
+```
+
+## Learning Outcomes
+- Handle runtime errors using try-except.
+- Define and raise custom exception classes.
+- Guarantee resource cleanup using context managers and finally blocks.
+- Chain exceptions using `raise from`.
+- Log internal errors without exposing sensitive information to API clients.
+- Aggregate multiple failures using ExceptionGroup and except*.
+- Implement compensating transactions using the Saga Pattern.
